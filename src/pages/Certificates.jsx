@@ -7,6 +7,7 @@ import deanListImg from '../assets/dean_list.jpeg';
 import copilotCertImg from '../assets/Certs/Microsoft Copilot Studio.jpg';
 import hpLifeCertImg from '../assets/Certs/AI for Business Professionals.jpg';
 import pythonCertImg from '../assets/Certs/Python 101 for Data Science.jpg';
+import shoppingAdsCertImg from '../assets/Certs/AI-Powered Shopping Ads.jpg';
 
 const Certificates = () => {
     const certificates = [
@@ -35,9 +36,10 @@ const Certificates = () => {
             id: 8,
             title: 'AI-Powered Shopping Ads Certification',
             issuer: 'Google Skillshop',
-            date: 'Sep 2026 · Expires Sep 2027',
+            date: '25 Sep 2026 · Expires 25 Sep 2027',
             category: 'Digital Marketing',
-            description: 'Google Skillshop certification on creating and optimising AI-powered Shopping campaigns in Google Ads.',
+            description: 'Google Skillshop certification on creating and optimising AI-powered Shopping campaigns in Google Ads. Certificate ID 195184298.',
+            image: shoppingAdsCertImg,
             link: 'https://skillshop.credential.net/90f52d30-c351-498a-a6fd-94bfbab043fe',
             icon: <ShoppingBag size={24} className="text-green-600" />
         },
