@@ -11,6 +11,7 @@ import neptuneGymPreview from '../assets/projects/Neptune Gym.jpg';
 import campusConnectPreview from '../assets/projects/CampusConnect.jpg';
 import amirulPortfolioPreview from '../assets/projects/AmirulPortfolio.png';
 import galleryCafePreview from '../assets/projects/175 Cfae.png';
+import selahPreview from '../assets/projects/SelahLogistics.jpg';
 
 const ProjectDetails = () => {
     const { id } = useParams();
@@ -69,6 +70,13 @@ const ProjectDetails = () => {
             tech: ['HTML/CSS/JS', 'Web Dev', 'UI/UX Design', 'GitHub Pages', 'Responsive Layout'],
             image: galleryCafePreview,
             link: 'https://lavanyaa7s.github.io/175-Gallery-Cafe/'
+        },
+        9: {
+            title: 'Selah Logistics Sdn. Bhd.',
+            description: "The official corporate website for Selah Logistics Sdn. Bhd., a freight forwarding company based in Puchong, Selangor. Built as a fast, responsive multi-page site, it covers the company's air, sea and land freight, customs clearance, door-to-door and supply chain services, along with past projects, the management team, client testimonials and office locations. A freight enquiry form sends a pre-filled quote request straight to the company's WhatsApp, and every page is SEO-optimised with its own metadata, a dynamic Open Graph preview card, a sitemap and robots.txt. All company content is kept in one central file so it can be updated without touching the layout.",
+            tech: ['Next.js 14', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'SEO', 'WhatsApp Integration'],
+            image: selahPreview,
+            link: 'https://selah-my.com'
         }
     };
 

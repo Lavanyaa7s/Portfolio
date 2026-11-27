@@ -10,6 +10,7 @@ import neptuneGymImg from '../assets/projects/Neptune Gym.jpg';
 import campusConnectImg from '../assets/projects/CampusConnect.jpg';
 import amirulPortfolioImg from '../assets/projects/AmirulPortfolio.png';
 import galleryCafeImg from '../assets/projects/175 Cfae.png';
+import selahImg from '../assets/projects/SelahLogistics.jpg';
 
 const Projects = () => {
     const projects = [
@@ -21,6 +22,7 @@ const Projects = () => {
         { id: 6, title: 'CampusConnect', category: 'Web Dev', image: campusConnectImg },
         { id: 7, title: 'Amirul Ibrahim Portfolio', category: 'Web Dev', image: amirulPortfolioImg },
         { id: 8, title: '175 Gallery Cafe', category: 'Web Dev', image: galleryCafeImg },
+        { id: 9, title: 'Selah Logistics Sdn. Bhd.', category: 'Web Dev', image: selahImg },
     ];
 
     return (
