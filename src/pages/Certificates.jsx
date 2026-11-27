@@ -1,12 +1,57 @@
 import { motion } from 'framer-motion';
-import { Award, Trophy, Sparkles, ExternalLink, CheckCircle2, Database } from 'lucide-react';
+import { Award, Trophy, Sparkles, ExternalLink, CheckCircle2, Database, Bot, Briefcase, ShoppingBag, Code2 } from 'lucide-react';
 import oracleCertImg from '../assets/Certs/LAVANYAA A_P SELAPAN_page-0001.jpg';
 import dtixCertImg from '../assets/Certs/dTIX COMPETITION.jpg';
 import aiRoadshowCertImg from '../assets/Certs/The Campus AI Roadshow.jpg';
 import deanListImg from '../assets/dean_list.jpeg';
+import copilotCertImg from '../assets/Certs/Microsoft Copilot Studio.jpg';
+import hpLifeCertImg from '../assets/Certs/AI for Business Professionals.jpg';
+import pythonCertImg from '../assets/Certs/Python 101 for Data Science.jpg';
 
 const Certificates = () => {
     const certificates = [
+        {
+            id: 6,
+            title: 'Microsoft Copilot Studio',
+            issuer: 'Microsoft × Simplilearn SkillUp',
+            date: '30 Sep 2026',
+            category: 'AI & Automation',
+            description: 'Declaration of Completion for the Microsoft Copilot Studio online course, covering how to build and configure AI-powered copilots and conversational agents. Certificate code 10812135.',
+            image: copilotCertImg,
+            icon: <Bot size={24} className="text-sky-600" />
+        },
+        {
+            id: 7,
+            title: 'AI for Business Professionals',
+            issuer: 'HP LIFE',
+            date: '25 Sep 2026',
+            category: 'AI & Business',
+            description: "Certificate of Completion from HP LIFE and HP Foundation covering AI's role in business, standalone AI tools versus integrated features, effective prompt writing, ethical use, and using AI tools for professional growth.",
+            image: hpLifeCertImg,
+            link: 'https://www.life-global.org/certificate/ae155001-57cf-4a39-824f-0c79cef71189',
+            icon: <Briefcase size={24} className="text-cyan-600" />
+        },
+        {
+            id: 8,
+            title: 'AI-Powered Shopping Ads Certification',
+            issuer: 'Google Skillshop',
+            date: 'Sep 2026 · Expires Sep 2027',
+            category: 'Digital Marketing',
+            description: 'Google Skillshop certification on creating and optimising AI-powered Shopping campaigns in Google Ads.',
+            link: 'https://skillshop.credential.net/90f52d30-c351-498a-a6fd-94bfbab043fe',
+            icon: <ShoppingBag size={24} className="text-green-600" />
+        },
+        {
+            id: 9,
+            title: 'Python 101 for Data Science',
+            issuer: 'Cognitive Class (IBM)',
+            date: '25 Sep 2026',
+            category: 'Programming & Data',
+            description: 'Completed with a passing grade: Python 101 for Data Science (PY0101EN), provided by IBM and powered by the IBM Developer Skills Network, covering Python basics, data structures, programming fundamentals and working with data.',
+            image: pythonCertImg,
+            link: 'https://courses.cognitiveclass.ai/certificates/431549e3bc2e47d68bae498247ad3016',
+            icon: <Code2 size={24} className="text-yellow-600" />
+        },
         {
             id: 1,
             title: 'Database Foundations',
@@ -30,10 +75,10 @@ const Certificates = () => {
         {
             id: 3,
             title: 'The Campus AI Roadshow',
-            issuer: 'University AI Roadshow & Workshop',
-            date: '2024 / Participation',
+            issuer: 'Universiti Teknikal Malaysia Melaka (UTeM)',
+            date: 'Apr 2026',
             category: 'AI & Software Tech',
-            description: 'Certificate of participation and completion for The Campus AI Roadshow, exploring cutting-edge artificial intelligence tools, LLMs, and practical software applications.',
+            description: 'Certificate of participation for The Campus AI Roadshow: Elevate Your Learning Journey with NotebookLM Enterprise, exploring AI tools and their practical use in learning and software development.',
             image: aiRoadshowCertImg,
             icon: <Sparkles size={24} className="text-violet-600" />
         },
@@ -137,6 +182,16 @@ const Certificates = () => {
                                         className="w-full btn btn-primary py-3 text-sm flex items-center justify-center gap-2 shadow-sm hover:shadow"
                                     >
                                         <span>View Certificate</span>
+                                        <ExternalLink size={16} />
+                                    </a>
+                                ) : cert.link ? (
+                                    <a
+                                        href={cert.link}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="w-full btn btn-primary py-3 text-sm flex items-center justify-center gap-2 shadow-sm hover:shadow"
+                                    >
+                                        <span>Show Credential</span>
                                         <ExternalLink size={16} />
                                     </a>
                                 ) : (
