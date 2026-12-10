@@ -12,6 +12,7 @@ import campusConnectPreview from '../assets/projects/CampusConnect.jpg';
 import amirulPortfolioPreview from '../assets/projects/AmirulPortfolio.png';
 import galleryCafePreview from '../assets/projects/175 Cfae.png';
 import selahPreview from '../assets/projects/SelahLogistics.jpg';
+import tabMindPreview from '../assets/projects/TabMind.png';
 
 const ProjectDetails = () => {
     const { id } = useParams();
@@ -77,6 +78,14 @@ const ProjectDetails = () => {
             tech: ['Next.js 14', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'SEO', 'WhatsApp Integration'],
             image: selahPreview,
             link: 'https://selah-my.com'
+        },
+        10: {
+            title: 'TabMind – Smart Tab Manager',
+            description: "A Chrome extension, published on the Chrome Web Store, that turns a cluttered browser window into tidy, topic-based tab groups. TabMind analyses your open tabs and proposes smart groups such as Development, Entertainment, AI Tools and Research, which you review first: rename a group, move tabs between groups, or reject a suggestion entirely. Nothing changes until you press Apply, so you always stay in control. A compact dark-themed popup brings together tab organisation, sessions, tab search and settings, with optional AI-powered grouping available by adding your own Gemini API key.",
+            tech: ['Chrome Extension (Manifest V3)', 'JavaScript', 'Chrome Tabs & Tab Groups API', 'Gemini API', 'UI/UX Design'],
+            image: tabMindPreview,
+            link: 'https://chromewebstore.google.com/detail/headmgimhlnffeclnongjhmpmileekjh',
+            linkLabel: 'Chrome Web Store'
         }
     };
 
@@ -106,7 +115,7 @@ const ProjectDetails = () => {
                                 rel="noopener noreferrer"
                                 className="btn btn-primary flex items-center gap-2 text-sm px-6 py-3 shadow-md hover:shadow-lg"
                             >
-                                <ExternalLink size={16} /> Live Demo ↗
+                                <ExternalLink size={16} /> {project.linkLabel || 'Live Demo'} ↗
                             </a>
                         )}
                     </div>
